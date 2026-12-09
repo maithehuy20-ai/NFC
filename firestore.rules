@@ -1,0 +1,75 @@
+rules_version = '2';
+service cloud.firestore {
+  match /databases/{database}/documents {
+
+    // Helper functions
+    function isValidId(id) {
+      return id is string && id.size() > 0 && id.size() <= 128;
+    }
+
+    function incoming() {
+      return request.resource.data;
+    }
+
+    function isValidVehicleCard(data) {
+      return data.cardNumber is string && data.cardNumber.size() > 0 && data.cardNumber.size() <= 128
+        && data.licensePlate is string && data.licensePlate.size() > 0 && data.licensePlate.size() <= 128
+        && (!('id' in data) || (data.id is string && data.id.size() <= 128))
+        && (!('cardUid' in data) || (data.cardUid is string && data.cardUid.size() <= 128))
+        && (!('vehicleType' in data) || (data.vehicleType is string && data.vehicleType.size() <= 256))
+        && (!('vehicleModel' in data) || (data.vehicleModel is string && data.vehicleModel.size() <= 512))
+        && (!('status' in data) || (data.status is string && data.status.size() <= 64))
+        && (!('frequency' in data) || (data.frequency is string && data.frequency.size() <= 64))
+        && (!('ownerName' in data) || (data.ownerName is string && data.ownerName.size() <= 256))
+        && (!('ownerPhone' in data) || (data.ownerPhone is string && data.ownerPhone.size() <= 64))
+        && (!('unitLocation' in data) || (data.unitLocation is string && data.unitLocation.size() <= 256))
+        && (!('registeredDate' in data) || (data.registeredDate is string && data.registeredDate.size() <= 128))
+        && (!('notes' in data) || (data.notes is string && data.notes.size() <= 4096))
+        && (!('updatedAt' in data) || (data.updatedAt is string && data.updatedAt.size() <= 128))
+        && (!('vehicleImage' in data) || (data.vehicleImage is string && data.vehicleImage.size() <= 5000000))
+        && (!('encryptedUid' in data) || (data.encryptedUid is string && data.encryptedUid.size() <= 512));
+    }
+
+    function isValidScanLog(data) {
+      return data.timestamp is string && data.timestamp.size() > 0 && data.timestamp.size() <= 64
+        && data.action in ['CHECK_IN', 'CHECK_OUT', 'INSPECT']
+        && (!('id' in data) || (data.id is string && data.id.size() <= 128))
+        && (!('cardUid' in data) || (data.cardUid is string && data.cardUid.size() <= 64))
+        && (!('cardNumber' in data) || (data.cardNumber is string && data.cardNumber.size() <= 64))
+        && (!('licensePlate' in data) || (data.licensePlate is string && data.licensePlate.size() <= 64))
+        && (!('result' in data) || data.result in ['VALID', 'WARNING_MISMATCH', 'UNREGISTERED', 'LOCKED'])
+        && (!('vehicleType' in data) || (data.vehicleType is string && data.vehicleType.size() <= 128))
+        && (!('vehicleModel' in data) || (data.vehicleModel is string && data.vehicleModel.size() <= 256))
+        && (!('operator' in data) || (data.operator is string && data.operator.size() <= 128))
+        && (!('notes' in data) || (data.notes is string && data.notes.size() <= 2048))
+        && (!('vehicleImage' in data) || (data.vehicleImage is string && data.vehicleImage.size() <= 5000000))
+        && (!('snapshotImage' in data) || (data.snapshotImage is string && data.snapshotImage.size() <= 5000000));
+    }
+
+    // Default deny for all unspecified collections
+    match /{document=**} {
+      allow read, write: if false;
+    }
+
+    // Test connection endpoint for connectivity check
+    match /test/connection {
+      allow read: if true;
+    }
+
+    // Vehicle cards collection for PC and Mobile real-time sync
+    match /vehicleCards/{cardId} {
+      allow read: if true;
+      allow create: if isValidId(cardId) && isValidVehicleCard(incoming());
+      allow update: if isValidId(cardId) && isValidVehicleCard(incoming());
+      allow delete: if isValidId(cardId);
+    }
+
+    // Scan logs collection for cross-device history mirroring
+    match /scanLogs/{logId} {
+      allow read: if true;
+      allow create: if isValidId(logId) && isValidScanLog(incoming());
+      allow update: if isValidId(logId) && isValidScanLog(incoming());
+      allow delete: if isValidId(logId);
+    }
+  }
+}

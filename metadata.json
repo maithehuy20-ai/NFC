@@ -1,0 +1,10 @@
+{
+  "name": "Remix NFC Parking Pro - Quét Thẻ Từ Xe Máy \u0026 Ô Tô",
+  "description": "Ứng dụng Android kiểm tra thông tin thẻ từ NFC quản lý xe: Mã số thẻ, Số thứ tự, Biển số xe, Loại xe và Hình ảnh xe đối soát.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

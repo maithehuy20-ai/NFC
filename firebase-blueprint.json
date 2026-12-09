@@ -1,0 +1,146 @@
+{
+  "entities": {
+    "VehicleCard": {
+      "title": "VehicleCard",
+      "description": "Thẻ từ NFC quản lý thông tin phương tiện xe máy hoặc ô tô",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Mã định danh thẻ trong hệ thống"
+        },
+        "cardUid": {
+          "type": "string",
+          "description": "Mã số thẻ UID của chip NFC hoặc 125KHz RFID"
+        },
+        "cardNumber": {
+          "type": "string",
+          "description": "Số thẻ định danh Number trong bãi xe"
+        },
+        "licensePlate": {
+          "type": "string",
+          "description": "Biển số xe kiểm soát"
+        },
+        "vehicleType": {
+          "type": "string",
+          "description": "Loại xe: Xe máy số, Xe tay ga, Ô tô 4-7 chỗ, Ô tô điện,..."
+        },
+        "vehicleModel": {
+          "type": "string",
+          "description": "Model hoặc kiểu dáng hiệu xe"
+        },
+        "vehicleImage": {
+          "type": "string",
+          "description": "Đường dẫn hoặc URL ảnh xe đăng ký"
+        },
+        "frequency": {
+          "type": "string",
+          "description": "Tần số thẻ: 13.56MHz, 125KHz hoặc DUAL"
+        },
+        "ownerName": {
+          "type": "string",
+          "description": "Họ tên chủ xe / cư dân"
+        },
+        "ownerPhone": {
+          "type": "string",
+          "description": "Số điện thoại liên hệ"
+        },
+        "unitLocation": {
+          "type": "string",
+          "description": "Vị trí căn hộ, phòng ban hoặc cơ quan"
+        },
+        "status": {
+          "type": "string",
+          "description": "Trạng thái thẻ: ACTIVE, LOCKED, EXPIRED"
+        },
+        "registeredDate": {
+          "type": "string",
+          "description": "Ngày đăng ký thẻ"
+        },
+        "notes": {
+          "type": "string",
+          "description": "Ghi chú thêm về thẻ xe"
+        },
+        "updatedAt": {
+          "type": "string",
+          "description": "Thời gian cập nhật gần nhất"
+        }
+      },
+      "required": ["cardUid", "cardNumber", "licensePlate", "vehicleType", "status"]
+    },
+    "ScanLog": {
+      "title": "ScanLog",
+      "description": "Nhật ký quét thẻ và kiểm tra xe ra vào bãi",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "description": "Mã định danh lượt quét"
+        },
+        "timestamp": {
+          "type": "string",
+          "description": "Thời gian quét thẻ dạng ISO"
+        },
+        "cardUid": {
+          "type": "string",
+          "description": "Mã số thẻ quét được"
+        },
+        "cardNumber": {
+          "type": "string",
+          "description": "Số thẻ định danh"
+        },
+        "licensePlate": {
+          "type": "string",
+          "description": "Biển số xe lúc quét"
+        },
+        "vehicleType": {
+          "type": "string",
+          "description": "Loại xe"
+        },
+        "vehicleModel": {
+          "type": "string",
+          "description": "Kiểu xe"
+        },
+        "vehicleImage": {
+          "type": "string",
+          "description": "Ảnh xe đăng ký trong hệ thống"
+        },
+        "snapshotImage": {
+          "type": "string",
+          "description": "Ảnh chụp thực tế từ camera tại barrier đối soát"
+        },
+        "action": {
+          "type": "string",
+          "description": "Hành động: CHECK_IN, CHECK_OUT, INSPECT"
+        },
+        "result": {
+          "type": "string",
+          "description": "Kết quả: VALID, WARNING_MISMATCH, UNREGISTERED, LOCKED"
+        },
+        "operator": {
+          "type": "string",
+          "description": "Cổng kiểm soát hoặc nhân viên trực"
+        },
+        "notes": {
+          "type": "string",
+          "description": "Ghi chú lượt quét"
+        }
+      },
+      "required": ["timestamp", "cardUid", "cardNumber", "licensePlate", "action", "result"]
+    }
+  },
+  "firestore": {
+    "/vehicleCards/{cardId}": {
+      "schema": {
+        "$ref": "VehicleCard"
+      },
+      "description": "Tập hợp danh sách thẻ từ quản lý xe được đồng bộ trên đám mây giữa PC và Mobile"
+    },
+    "/scanLogs/{logId}": {
+      "schema": {
+        "$ref": "ScanLog"
+      },
+      "description": "Tập hợp nhật ký quẹt thẻ ra vào được đồng bộ giữa PC và Mobile"
+    }
+  }
+}

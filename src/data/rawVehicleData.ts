@@ -1,0 +1,86 @@
+// File chứa dữ liệu gốc CSV do người dùng cung cấp
+export const RAW_VEHICLE_CSV_PART1 = `Mã số thẻ (UID),Number (Số thẻ),Biển số xe,Loại xe,Mẫu xe,Hình ảnh xe,Chủ sở hữu,Số điện thoại,Vị trí căn hộ,Trạng thái,Ngày đăng ký,Ghi chú
+C4:63:1A:61,13833,A3A02-13833,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN THI NGOC TRAM,0902 580 666,C22-10,ACTIVE,2025-01-15,Thẻ kép 125K/13.56M
+7D:5E:C8:FD,14843,D2710-14843,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,LE GIA HAO,0902 581 666,C20-21,ACTIVE,2025-01-16,Thẻ kép 125K/13.56M
+7D:AE:E5:FD,14854,D3A07-14854,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,TRAN QUOC VIET,0902 582 666,C20-19,ACTIVE,2025-01-17,Thẻ kép 125K/13.56M
+2C:DA:FD:DF,12544,B12B-15-12544,Xe tay ga,Honda Air Blade,/src/assets/images/scooter_honda_sh_1792137930479.jpg,HOANG THI TUNG,0902 583 666,C22-10,ACTIVE,2025-01-18,Thẻ kép 125K/13.56M
+5D:77:BF:FD,14851,B2008-14851,Xe tay ga,Honda Lead,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN THI CHUC QUYNH,0902 584 666,A17-08,ACTIVE,2025-01-19,Thẻ kép 125K/13.56M
+0C:1A:F5:DF,12540,B11-18-12540,Xe tay ga,Yamaha Grande,/src/assets/images/scooter_honda_sh_1792137930479.jpg,HUA THANH DUNG,0902 585 666,B21-15,ACTIVE,2025-01-20,Thẻ kép 125K/13.56M
+8D:45:AE:FD,14855,B2903-14855,Xe tay ga,Honda Vision,/src/assets/images/scooter_honda_sh_1792137930479.jpg,HA MY VAN,0902 586 666,B06-09,ACTIVE,2025-01-21,Thẻ kép 125K/13.56M
+6D:BF:D5:FD,14850,B1206-14850,Xe tay ga,Honda SH Mode,/src/assets/images/scooter_honda_sh_1792137930479.jpg,DUONG HOANG MINH,0902 587 666,B06-09,ACTIVE,2025-01-22,Thẻ kép 125K/13.56M
+2C:43:31:7B,21102,C2005-21102,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,LE VAN LOI,0902 588 666,D22-03,ACTIVE,2025-01-23,Thẻ kép 125K/13.56M
+7C:E9:67:7B,21101,C2005-21101,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,LE VAN LOI,0902 589 666,BQL,ACTIVE,2025-01-24,Thẻ kép 125K/13.56M
+44:57:6C:BA,450,36B6-46053,Xe tay ga,Honda Lead,/src/assets/images/scooter_honda_sh_1792137930479.jpg,TRINH THI CUC,0902 590 666,B12-20,ACTIVE,2025-01-25,Thẻ kép 125K/13.56M
+AC:E4:15:A3,8532,A1603-8532,Xe tay ga,Yamaha NVX,/src/assets/images/scooter_honda_sh_1792137930479.jpg,PHAM NHAT HUY,0902 591 666,B18-10,ACTIVE,2025-01-26,Thẻ kép 125K/13.56M
+E4:0F:2C:3B,2088,59M2-28611,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,BANH GIA MAN,0902 592 666,D12-03,ACTIVE,2025-01-27,Thẻ kép 125K/13.56M
+5D:4A:D5:55,512,59P2-33132,Xe tay ga,Honda Air Blade,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN TANG THI,0902 593 666,C27-20,ACTIVE,2025-01-28,Thẻ kép 125K/13.56M
+7C:5A:10:F0,12543,B1109-12543,Xe tay ga,Honda Vision,/src/assets/images/scooter_honda_sh_1792137930479.jpg,DUONG VAN PHUC,0902 594 666,C23-12,ACTIVE,2025-01-29,Thẻ kép 125K/13.56M
+0C:6E:48:29,12495,75L1-8678,Xe tay ga,Honda SH Mode,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN QUANG HUY,0902 595 666,C06-21,ACTIVE,2025-01-30,Thẻ kép 125K/13.56M
+1D:03:E9:FD,14874,C2310-14874,Xe tay ga,Honda Wave RSX,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN CHI THANH,0902 596 666,D27-02,ACTIVE,2025-01-31,Thẻ kép 125K/13.56M
+2D:D4:E1:FD,14833,B12A07-14833,Xe tay ga,Honda Air Blade,/src/assets/images/scooter_honda_sh_1792137930479.jpg,LE HO VAN,0902 597 666,C20-03,ACTIVE,2025-02-01,Thẻ kép 125K/13.56M
+2D:A7:E2:FD,14847,C1905-14847,Xe tay ga,Honda Vision,/src/assets/images/scooter_honda_sh_1792137930479.jpg,DINH THI NGOC ANH,0902 598 666,C08-08,ACTIVE,2025-02-02,Thẻ kép 125K/13.56M
+3D:BC:B4:FD,14841,C2815-14841,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN THI BINH AN,0902 599 666,C25-15,ACTIVE,2025-02-03,Thẻ kép 125K/13.56M
+3D:EF:D5:FD,14880,C2007-14880,Xe tay ga,Honda Lead,/src/assets/images/scooter_honda_sh_1792137930479.jpg,HUYNH NGO CHINH DAI,0902 600 666,C10-15,ACTIVE,2025-02-04,Thẻ kép 125K/13.56M
+B7:49:FA:EE,06796,C2815-06796,Xe tay ga,Honda Air Blade,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN THI BINH AN,0902 601 666,B12B-15,ACTIVE,2025-02-05,Thẻ kép 125K/13.56M
+C0:CE:F0:3D,07114,A12A01-07114,Xe tay ga,Honda Vision,/src/assets/images/scooter_honda_sh_1792137930479.jpg,TRAN QUOC KHUAN,0902 602 666,A-S09,ACTIVE,2025-02-06,Thẻ kép 125K/13.56M
+CD:CD:B9:FD,14832,A1908-14832,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,BUI HAI NHI,0902 603 666,C20-21,ACTIVE,2025-02-07,Thẻ kép 125K/13.56M
+AD:AB:DF:FD,14877,C2521-14877,Xe tay ga,Yamaha Janus,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN VAN HOANG,0902 604 666,C12B-03,ACTIVE,2025-02-08,Thẻ kép 125K/13.56M
+8D:4A:C3:FD,14845,D2708-14845,Xe tay ga,Honda Vision,/src/assets/images/scooter_honda_sh_1792137930479.jpg,HA THI BICH TUYEN,0902 605 666,C24-18,ACTIVE,2025-02-09,Thẻ kép 125K/13.56M
+C4:FE:5F:BA,03925,B1819-03925,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,VU THI XUAN,0902 606 666,D16-06,ACTIVE,2025-02-10,Thẻ kép 125K/13.56M
+2D:67:CA:FD,14881,C2115-14881,Xe tay ga,Honda Air Blade,/src/assets/images/scooter_honda_sh_1792137930479.jpg,VU THI NGUYET,0902 607 666,B15-05,ACTIVE,2025-02-11,Thẻ kép 125K/13.56M
+6C:5D:F2:DF,12964,C1101-12964,Xe tay ga,Honda Lead,/src/assets/images/scooter_honda_sh_1792137930479.jpg,DO VAN HUYEN,0902 608 666,C26-18,ACTIVE,2025-02-12,Thẻ kép 125K/13.56M
+5D:35:D8:FD,14895,14895-A3A10,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,LUU THI HOANG QUAN,0902 609 666,C26-18,ACTIVE,2025-02-13,Thẻ kép 125K/13.56M
+2D:B5:D0:FD,14842,C12B12-14842,Xe tay ga,Honda Vision,/src/assets/images/scooter_honda_sh_1792137930479.jpg,TON THUC PHAN,0902 610 666,B05-21,ACTIVE,2025-02-14,Thẻ kép 125K/13.56M
+DD:F8:DC:FD,14873,14873-D2302,Xe tay ga,Honda Air Blade,/src/assets/images/scooter_honda_sh_1792137930479.jpg,LE VAN THAO,0902 611 666,BV,ACTIVE,2025-02-15,Thẻ kép 125K/13.56M
+4D:9D:CD:FD,14886,C1805-14886,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,TRAN KHIEM MINH NGOC,0902 612 666,B26-09,ACTIVE,2025-02-16,Thẻ kép 125K/13.56M
+E3:25:7B:CC,15825,C0709-15825,Xe tay ga,Honda SH Mode,/src/assets/images/scooter_honda_sh_1792137930479.jpg,PHAM MINH KHANG,0902 613 666,D25-03,ACTIVE,2025-02-17,Thẻ kép 125K/13.56M
+37:68:35:9F,06957,B2118-06957,Xe tay ga,Honda Air Blade,/src/assets/images/scooter_honda_sh_1792137930479.jpg,LE PHU DUC,0902 614 666,D27-09,ACTIVE,2025-02-18,Thẻ kép 125K/13.56M
+3D:F1:D5:FD,14827,C12A16-14827,Xe tay ga,Honda Vision,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN THI NGOC NHUNG,0902 615 666,D11-09,ACTIVE,2025-02-19,Thẻ kép 125K/13.56M
+9D:3C:CA:FD,14888,C1703-14888,Xe tay ga,Honda Lead,/src/assets/images/scooter_honda_sh_1792137930479.jpg,LUU TUAN HAI,0902 616 666,B28-17,ACTIVE,2025-02-20,Thẻ kép 125K/13.56M
+1D:D0:C6:FD,14811,B0716-14811,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,GIANG NHUAN SUONG,0902 617 666,B-S12,ACTIVE,2025-02-21,Thẻ kép 125K/13.56M
+3D:58:C0:FD,14852,D2108-14852,Xe tay ga,Honda Vision,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN THI YEN LIEN,0902 618 666,A07-09,ACTIVE,2025-02-22,Thẻ kép 125K/13.56M
+CD:E7:E0:FD,14831,B0801-14831,Xe tay ga,Honda Air Blade,/src/assets/images/scooter_honda_sh_1792137930479.jpg,PHAM THI HAI HA,0902 619 666,C12B-17,ACTIVE,2025-02-23,Thẻ kép 125K/13.56M
+9D:DA:DF:FD,14806,C12B16-14806,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,TRAN NGOC HIEU,0902 620 666,A29-03,ACTIVE,2025-02-24,Thẻ kép 125K/13.56M
+FD:CB:C4:FD,14821,C2521-14821,Xe tay ga,Honda Lead,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN VAN HOANG,0902 621 666,A23-06,ACTIVE,2025-02-25,Thẻ kép 125K/13.56M
+1D:38:C0:FD,14801,A12-1014801,Xe tay ga,Honda Vision,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN CHUAN NAM,0902 622 666,A29-03,ACTIVE,2025-02-26,Thẻ kép 125K/13.56M
+`;
+export const RAW_VEHICLE_CSV_PART2 = `
+FD:F5:B3:FD,4807,C261-114830,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,DANG NGOC LONG,0902 623 666,B12A-16,ACTIVE,2025-02-27,Thẻ kép 125K/13.56M
+CD:EC:D9:FD,14883,B2711-14883,Xe tay ga,Honda Air Blade,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN THI THUY NGOC,0902 624 666,B27-07,ACTIVE,2025-02-28,Thẻ kép 125K/13.56M
+FD:73:C0:FD,4806,12B1-014808,Xe tay ga,Honda Vision,/src/assets/images/scooter_honda_sh_1792137930479.jpg,THIEU THI LY,0902 625 666,A17-11,ACTIVE,2025-03-01,Thẻ kép 125K/13.56M
+3C:1A:01:F0,12581,C12A21-12581,Xe tay ga,Honda Lead,/src/assets/images/scooter_honda_sh_1792137930479.jpg,TRUONG HOANG VIET,0902 626 666,C10-12,ACTIVE,2025-03-02,Thẻ kép 125K/13.56M
+9D:98:E0:FD,14865,B1905-14865,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN THI THU KIEU,0902 627 666,A29-03,ACTIVE,2025-03-03,Thẻ kép 125K/13.56M
+8C:6A:F0:DF,12535,B12B15-12535,Xe tay ga,Honda Air Blade,/src/assets/images/scooter_honda_sh_1792137930479.jpg,HOANG THI TUNG,0902 628 666,A29-03,ACTIVE,2025-03-04,Thẻ kép 125K/13.56M
+FC:90:F6:DF,4804,A110-912533,Xe tay ga,Honda Vision,/src/assets/images/scooter_honda_sh_1792137930479.jpg,PHAN HAI LONG,0902 629 666,D12-08,ACTIVE,2025-03-05,Thẻ kép 125K/13.56M
+8D:E8:D8:FD,14864,B1812-14864,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN HO QUOC LUC,0902 630 666,A3A-09,ACTIVE,2025-03-06,Thẻ kép 125K/13.56M
+9D:F6:C5:FD,14822,C12B17-14822,Xe tay ga,Honda Lead,/src/assets/images/scooter_honda_sh_1792137930479.jpg,TRAN THI LE,0902 631 666,A23-02,ACTIVE,2025-03-07,Thẻ kép 125K/13.56M
+7D:68:E8:FD,14836,C2305-14836,Xe tay ga,Honda Air Blade,/src/assets/images/scooter_honda_sh_1792137930479.jpg,LUU HUY CHIEN,0902 632 666,A22-02,ACTIVE,2025-03-08,Thẻ kép 125K/13.56M
+ED:97:C5:FD,14802,A19-06,Xe tay ga,Honda Vision,/src/assets/images/scooter_honda_sh_1792137930479.jpg,BUI VAN THANG,0902 633 666,A29-08,ACTIVE,2025-03-09,Thẻ kép 125K/13.56M
+10:C9:EF:3D,06676,D2907-06676,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,Nguyen Thanh Thao,0902 634 666,D-S02,ACTIVE,2025-03-10,Thẻ kép 125K/13.56M
+9D:85:E8:FD,14863,B1820-14863,Xe tay ga,Honda Air Blade,/src/assets/images/scooter_honda_sh_1792137930479.jpg,HUYNH LE THANH THAO,0902 635 666,D05-15,ACTIVE,2025-03-11,Thẻ kép 125K/13.56M
+BD:1B:BE:FD,14862,B2115-14862,Xe tay ga,Honda Vision,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN PHUONG THAO,0902 636 666,C05-03,ACTIVE,2025-03-12,Thẻ kép 125K/13.56M
+FC:1C:08:F0,4802,1262-0D1811,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,PHAM HOANG VINH,0902 637 666,A12A-09,ACTIVE,2025-03-13,Thẻ kép 125K/13.56M
+CD:1E:B2:FD,14853,D12A05-14853,Xe tay ga,Honda Lead,/src/assets/images/scooter_honda_sh_1792137930479.jpg,HO THU HUONG,0902 638 666,C29-17,ACTIVE,2025-03-14,Thẻ kép 125K/13.56M
+FD:27:B1:FD,14875,A1707-14875,Xe tay ga,Honda Vision,/src/assets/images/scooter_honda_sh_1792137930479.jpg,DO NGOC DUYEN,0902 639 666,C27-18,ACTIVE,2025-03-15,Thẻ kép 125K/13.56M
+4D:7E:C3:FD,14574,C1221-14574,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,VU THI NGOC THAO,0902 640 666,D21-07,ACTIVE,2025-03-16,Thẻ kép 125K/13.56M
+EC:37:1A:F0,4792,A150-312524,Xe tay ga,Honda Air Blade,/src/assets/images/scooter_honda_sh_1792137930479.jpg,TRAN ANH TUAN,0902 641 666,D07-08,ACTIVE,2025-03-17,Thẻ kép 125K/13.56M
+F7:FD:67:EB,4801,B2007-6638,Xe tay ga,Honda Lead,/src/assets/images/scooter_honda_sh_1792137930479.jpg,PHAM HO DUY,0902 642 666,D23-12,ACTIVE,2025-03-18,Thẻ kép 125K/13.56M
+F2:41:05:C1,4796,8708-D2212,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,PHAM THI MY PHUONG,0902 643 666,A28-16,ACTIVE,2025-03-19,Thẻ kép 125K/13.56M
+DC:FA:0F:F0,4780,A243-12538,Xe tay ga,Honda Vision,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN THANH DUNG,0902 644 666,A07-08,ACTIVE,2025-03-20,Thẻ kép 125K/13.56M
+3D:76:CE:FD,14848,D2703-14848,Xe tay ga,Honda Air Blade,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN THI MY DUYEN,0902 645 666,C11-07,ACTIVE,2025-03-21,Thẻ kép 125K/13.56M
+DC:CD:FC:DF,4779,D160-512612,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN THI CHINH,0902 646 666,D24-08,ACTIVE,2025-03-22,Thẻ kép 125K/13.56M
+F2:22:4D:C1,4795,8666-C0720,Xe tay ga,Honda Lead,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN HUYNH QUE NAM,0902 647 666,D12B-03,ACTIVE,2025-03-23,Thẻ kép 125K/13.56M
+F0:42:D5:0B,4794,6718-A1106,Xe tay ga,Honda Vision,/src/assets/images/scooter_honda_sh_1792137930479.jpg,TRAN MINH TRUNG,0902 648 666,C27-18,ACTIVE,2025-03-24,Thẻ kép 125K/13.56M
+E2:EE:1A:C1,4787,8544-A0805,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN THI BICH TRAM,0902 649 666,B10-05,ACTIVE,2025-03-25,Thẻ kép 125K/13.56M
+E2:0B:03:C1,4783,8664-C0708,Xe tay ga,Honda Air Blade,/src/assets/images/scooter_honda_sh_1792137930479.jpg,KHONG TAN QUOC,0902 650 666,C27-03,ACTIVE,2025-03-26,Thẻ kép 125K/13.56M
+CD:8C:AD:FD,14900,D1115-14900,Xe tay ga,Honda Vision,/src/assets/images/scooter_honda_sh_1792137930479.jpg,THI THANH TAM,0902 651 666,C20-15,ACTIVE,2025-03-27,Thẻ kép 125K/13.56M
+DD:BD:B7:FD,14861,B2718-14861,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,DANG MINH TINH,0902 652 666,C20-08,ACTIVE,2025-03-28,Thẻ kép 125K/13.56M
+5C:4F:F5:DF,12596,C1920-12596,Xe tay ga,Honda Lead,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN DUC HAI,0902 653 666,D19-01,ACTIVE,2025-03-29,Thẻ kép 125K/13.56M
+FD:0F:B0:FD,14846,D0903-14846,Xe tay ga,Honda Air Blade,/src/assets/images/scooter_honda_sh_1792137930479.jpg,DANG KIEU HOAI GIANG,0902 654 666,C12A-12,ACTIVE,2025-03-30,Thẻ kép 125K/13.56M
+DC:B8:05:F0,4778,D2108-12614,Xe tay ga,Honda Vision,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN THI YEN LIEN,0902 655 666,A11-05,ACTIVE,2025-03-31,Thẻ kép 125K/13.56M
+DC:96:07:F0,4777,D271-012539,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,NGUYEN THI MY NGOC,0902 656 666,A07-15,ACTIVE,2025-04-01,Thẻ kép 125K/13.56M
+2D:B8:D0:FD,14860,B1505-14860,Xe tay ga,Honda Lead,/src/assets/images/scooter_honda_sh_1792137930479.jpg,LUONG NHAT THUY DIEM,0902 657 666,C15-20,ACTIVE,2025-04-02,Thẻ kép 125K/13.56M
+DC:43:F5:DF,4776,C720-12608,Xe tay ga,Honda Air Blade,/src/assets/images/scooter_honda_sh_1792137930479.jpg,HUYNH NGO CHINH DAI,0902 658 666,C16-05,ACTIVE,2025-04-03,Thẻ kép 125K/13.56M
+AD:E2:B4:FD,14899,A0610-14899,Xe tay ga,Honda Vision,/src/assets/images/scooter_honda_sh_1792137930479.jpg,PHAN DINH HOA,0902 659 666,A12A-10,ACTIVE,2025-04-04,Thẻ kép 125K/13.56M
+FD:F9:B0:FD,14898,A3A06-14898,Xe tay ga,Honda SH 150i,/src/assets/images/scooter_honda_sh_1792137930479.jpg,HONG THI NGUYEN THUY,0902 660 666,BQLTN,ACTIVE,2025-04-05,Thẻ kép 125K/13.56M
+`;
